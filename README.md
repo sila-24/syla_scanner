@@ -33,7 +33,7 @@ Nmap harika bir araç, ama adeta bir "kara kutu". Bu projeyi, port taramanın na
 ## Kurulum
 
 ```bash
-git clone [https://github.com/sila-24/syla_scanner.git](https://github.com/sila-24/syla_scanner.git)
+git clone https://github.com/sila-24/syla_scanner.git
 cd syla_scanner
 python3 syla_scanner.py --help
 ```

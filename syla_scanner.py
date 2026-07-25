@@ -72,6 +72,13 @@ def port_araligini_coz(port_str):
             portlar.update(range(int(baslangic), int(bitis) + 1))
         else:
             portlar.add(int(parca))
+
+    for port in portlar:
+        if port < 1 or port > 65535: #Tüm portların aralığını kontrol ettim çünkü eğer beklenmeyen bir sayı gelirse program çökmesin.
+            print(f"{Renk.KIRMIZI}[!] Hata: Gecersiz bir port veya port araligi belirttiniz. "
+                  f"Portlar 1 ile 65535 arasinda olmali.{Renk.RESET}")  #Kullanıcıya haber verdim
+            sys.exit(1) #Programımın güvenli bir şekilde 1 hata koduyla çıkış yapmasını sağlar.
+
     return sorted(portlar)
 
 
